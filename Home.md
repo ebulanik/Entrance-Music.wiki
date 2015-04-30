@@ -11,3 +11,4 @@ http://www.ebay.com/itm/Raspberry-Pi-2-Model-B-1GB-RAM-Latest-Version-2015-6x-Fa
 Xmi Mini 2
 http://www.amazon.com/X-Mini-XAM4-B-Portable-Capsule-Speaker/dp/B001UEBN42
 
+Power Calculation
