@@ -13,7 +13,3 @@ http://www.amazon.com/X-Mini-XAM4-B-Portable-Capsule-Speaker/dp/B001UEBN42
 or
 http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR0.TRC0.H0.XPhilips+SPA2201%2F10.TRS0&_nkw=Philips+SPA2201%2F10&_sacat=0
 
-Power Calculation
-
-SW List
-omxplayer example.mp3
