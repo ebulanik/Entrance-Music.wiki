@@ -7,7 +7,7 @@ Part List
 wifi dongle				
 http://www.ebay.com/itm/Tenda-W311MI-NANO-150Mbps-WiFi-Wireless-N-WLAN-150N-USB2-0-Adapter-Stick-Dongle-/280804190629?pt=LH_DefaultDomain_15&hash=item41613be9a5							
 
-4Gb SD card with PC adapter
+4Gb micro SD card with PC adapter
 http://www.ebay.com/itm/Micro-SD-2GB-4GB-8GB-16GB-32GB-TF-Memory-Card-For-Samsung-Galaxy-S5-Mini-S5-S4-/131386909948
 
 Raspberry Pi 2 B
