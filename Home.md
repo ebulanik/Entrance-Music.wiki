@@ -4,6 +4,10 @@ Part List
 
 2.1A USB power supply, maybe you already have one. 
 
+
+Magnetic Door Sensor
+http://www.ebay.com/itm/ASR-38B-Wired-Wooden-Door-Window-Sensor-Switch-Home-Security-Magnetic-Alarm-HOT/121607217919?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D30987%26meid%3D2b2fe9713c204c58b830c9a0f21a71b6%26pid%3D100005%26rk%3D4%26rkt%3D6%26sd%3D271865125506&rt=nc
+
 wifi dongle				
 http://www.ebay.com/itm/Tenda-W311MI-NANO-150Mbps-WiFi-Wireless-N-WLAN-150N-USB2-0-Adapter-Stick-Dongle-/280804190629?pt=LH_DefaultDomain_15&hash=item41613be9a5							
 
