@@ -25,4 +25,6 @@ or
 http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR0.TRC0.H0.XPhilips+SPA2201%2F10.TRS0&_nkw=Philips+SPA2201%2F10&_sacat=0
 
 Installation
-sudo apt-get install libnl-3-dev
+
+sudo apt-get install libnl-3-dev libssl-dev
+
