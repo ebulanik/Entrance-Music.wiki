@@ -26,5 +26,25 @@ http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR0.TRC0.H0
 
 Installation
 
-sudo apt-get install libnl-3-dev libssl-dev
+sudo apt-get install libnl-genl-3-dev
 
+sudo apt-get install libssl-dev
+
+sudo apt-get -y install iw
+
+sudo apt-get -y install ethtool
+
+sudo airodump-ng-oui-update
+
+git clone git://git.drogon.net/wiringPi
+
+cd wiringPi
+
+sudo ./build
+
+
+Run
+
+sudo airmon-ng start wlan0
+
+sudo airodump-ng wlan0mon
